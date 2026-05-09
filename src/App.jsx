@@ -5,6 +5,7 @@ import Home from './pages/Home';
 import Forecast from './pages/Forecast';
 import Favorites from './pages/Favorites';
 import Settings from './pages/Settings';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </AnimatePresence>
+        <Analytics />
       </Layout>
     </Router>
   );
