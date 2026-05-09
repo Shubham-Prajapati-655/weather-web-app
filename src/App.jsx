@@ -9,20 +9,22 @@ import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   return (
-    <Router>
-      <Layout>
-        <AnimatePresence mode="wait">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/forecast" element={<Forecast />} />
-            <Route path="/favorites" element={<Favorites />} />
-            <Route path="/settings" element={<Settings />} />
-            <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
-        </AnimatePresence>
-        <Analytics />
-      </Layout>
-    </Router>
+    <>
+      <Router>
+        <Layout>
+          <AnimatePresence mode="wait">
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/forecast" element={<Forecast />} />
+              <Route path="/favorites" element={<Favorites />} />
+              <Route path="/settings" element={<Settings />} />
+              <Route path="*" element={<Navigate to="/" replace />} />
+            </Routes>
+          </AnimatePresence>
+        </Layout>
+      </Router>
+      <Analytics />
+    </>
   );
 }
 
